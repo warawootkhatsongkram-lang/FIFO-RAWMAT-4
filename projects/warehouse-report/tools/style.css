@@ -1,0 +1,118 @@
+@page{size:A4 landscape;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#14283D;--navy2:#1F3A56;--gold:#E8A500;--red:#C8362D;--green:#1E8E4E;--ink:#1B2430;--mut:#5E6B7A;--bg:#F4F6F9;--line:#DDE3EA}
+body{font-family:'Loma','Sarabun','Noto Sans Thai',sans-serif;color:var(--ink);font-size:10.5pt;line-height:1.5;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:297mm;height:210mm;position:relative;overflow:hidden;page-break-after:always;padding:12mm 12mm 14mm;background:#fff;border-top:5mm solid var(--navy)}
+.page::before{content:"";position:absolute;left:0;right:0;top:0;height:1.4mm;background:var(--gold)}
+.foot{position:absolute;left:12mm;right:12mm;bottom:5mm;font-size:8pt;color:var(--mut);display:flex;justify-content:space-between;border-top:.3mm solid var(--line);padding-top:1.5mm}
+.foot::before{content:"LOFT STORE · สรุปผลงานปรับปรุงโกดังวัตถุดิบ (ก่อน–หลัง)"}
+/* หัวข้อ */
+.ttl{display:flex;align-items:center;gap:5mm;margin-bottom:4mm}
+.ttl h2{font-size:18pt;line-height:1.25;color:var(--navy)}
+.ttl p{font-size:9.5pt;color:var(--mut)}
+.num{background:var(--navy);color:#fff;font-weight:700;font-size:15pt;min-width:13mm;padding:1mm 2.5mm;border-radius:2mm;text-align:center;white-space:nowrap;border-bottom:1mm solid var(--gold)}
+.num.sm{font-size:10pt;min-width:9mm;padding:.3mm 1.8mm;border-bottom-width:.6mm}
+.daytag{margin-left:auto;background:var(--bg);border:.3mm solid var(--line);color:var(--navy2);font-size:9pt;padding:1mm 3mm;border-radius:6mm;white-space:nowrap}
+.daytag.sm{margin-left:2mm;font-size:8pt;padding:.3mm 2.2mm}
+.ptitle{margin-bottom:5mm}.ptitle h2{font-size:18pt;color:var(--navy)}.ptitle p{font-size:9.5pt;color:var(--mut)}
+/* รูป */
+.pair{display:flex;align-items:center;justify-content:center;gap:2mm}
+.grp{display:flex;align-items:flex-start}
+.ph{flex:none}
+.fr{position:relative;border-radius:2.5mm;overflow:hidden;background:#222;box-shadow:0 .6mm 2mm rgba(0,0,0,.25)}
+.fr img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.before .fr{outline:.9mm solid var(--red);outline-offset:-.9mm}
+.ph.after .fr{outline:.9mm solid var(--green);outline-offset:-.9mm}
+.ph.step .fr{outline:.9mm solid #6B7C93;outline-offset:-.9mm}
+.badge{position:absolute;left:2mm;top:2mm;color:#fff;font-weight:700;font-size:10pt;padding:.4mm 2.6mm;border-radius:1.5mm;line-height:1.5}
+.badge i{font-style:normal;font-size:6.5pt;font-weight:400;opacity:.85;margin-left:.8mm}
+.badge.before{background:var(--red)}.badge.after{background:var(--green)}.badge.step{background:#5B6C82}
+.ph figcaption{font-size:8pt;color:var(--mut);margin-top:1mm;line-height:1.3;min-height:4mm}
+.arrow{flex:none;width:11mm;height:11mm;border-radius:50%;background:var(--gold);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:11pt;margin:0 1mm;box-shadow:0 .5mm 1.5mm rgba(0,0,0,.3)}
+.arrow span{margin-left:.6mm}
+/* หน้างานรายจุด */
+.stage.side{display:flex;gap:6mm;align-items:center}
+.stage.side .pair{flex:none}
+.stage.side .panel{flex:1;min-width:0}
+.stage.below .pair{margin-bottom:3mm}
+.txt3{display:flex;gap:3mm}
+.stage.side .txt3{flex-direction:column}
+.tb{flex:1;border-left:1.2mm solid;padding:1.5mm 3mm;background:var(--bg);border-radius:0 2mm 2mm 0}
+.tb h4{font-size:9pt;margin-bottom:.5mm}.tb p{font-size:9.5pt;line-height:1.45}
+.tb.red{border-color:var(--red)}.tb.red h4{color:var(--red)}
+.tb.navy{border-color:var(--navy)}.tb.navy h4{color:var(--navy)}
+.tb.green{border-color:var(--green);background:#EAF6EE}.tb.green h4{color:var(--green)}
+/* หลายงานต่อหน้า */
+.mrow{display:flex;align-items:center;gap:5mm;margin-bottom:3.5mm;padding-bottom:3mm;border-bottom:.3mm solid var(--line)}
+.mrow:last-child{border-bottom:0}
+.mrow .pair{flex:none}
+.mtxt{flex:1;min-width:0}
+.mh{display:flex;align-items:center;gap:2mm;margin-bottom:1.2mm;font-size:11pt}
+.mtxt p,.sbody p{font-size:9.5pt;line-height:1.5;color:#2b3645}
+/* งานเสร็จอื่นๆ */
+.scards{display:flex;gap:5mm}
+.scard{flex:1;min-width:0}
+.sph{display:flex;justify-content:center;margin-bottom:3mm}
+.sbody{background:var(--bg);border-radius:2mm;padding:2.5mm 3mm}
+/* ปก */
+.page.cover{border-top-width:0;padding-top:0;background:#fff}
+.page.cover::before{height:0}
+.cover-head{margin:0 -12mm;padding:11mm 12mm 7mm;background:var(--navy);color:#fff;border-bottom:1.6mm solid var(--gold)}
+.kicker{color:var(--gold);font-size:9pt;letter-spacing:.8mm;font-weight:700}
+.cover-head h1{font-size:25pt;line-height:1.25;margin:1mm 0 1mm}
+.cover-head p{font-size:11pt;opacity:.92}
+.kpis{display:flex;gap:4mm;margin:5mm 0 4.5mm}
+.kpi{flex:1;background:var(--bg);border-radius:2.5mm;padding:2.5mm 4mm;display:flex;align-items:center;gap:3.5mm;border-left:1.6mm solid var(--green)}
+.kpi b{font-size:28pt;color:var(--green);line-height:1}
+.kpi span{font-size:9.5pt;color:var(--mut);line-height:1.35}
+.kpi.warn{border-color:var(--gold)}.kpi.warn b{color:#B77F00}
+.heros{display:flex;gap:4mm}
+.hero{flex:1;min-width:0}
+.hero .hp{display:flex;gap:1.5mm;justify-content:center}
+.hero .ph figcaption{display:none}
+.hero .badge{font-size:8pt;padding:.2mm 1.8mm}.hero .badge i{display:none}
+.hero .hl{font-size:9pt;line-height:1.4;margin-top:1.8mm;color:#2b3645;text-align:center}
+.hero .hl b{color:var(--navy);font-size:10pt}
+.why{margin-top:4mm;background:#FFF8E5;border-left:1.6mm solid var(--gold);padding:2.5mm 4mm;font-size:9.5pt;line-height:1.5;border-radius:0 2mm 2mm 0}
+/* สารบัญ */
+.cols3{display:flex;gap:5mm}
+.dcol{flex:1;min-width:0}
+.dh{background:var(--navy);color:#fff;font-weight:700;padding:2mm 4mm;border-radius:2mm 2mm 0 0;font-size:11pt;line-height:1.35;border-bottom:1mm solid var(--gold)}
+.dh small{font-weight:400;font-size:9pt;opacity:.85}
+.dcol ul{list-style:none;border:.3mm solid var(--line);border-top:0;border-radius:0 0 2mm 2mm}
+.dcol li{padding:1.4mm 3mm;border-bottom:.2mm solid var(--line);font-size:9.5pt;display:flex;gap:2mm;line-height:1.35}
+.dcol li:last-child{border-bottom:0}
+.ok{color:var(--green);font-weight:700}.no{color:var(--navy);font-weight:700;min-width:6mm}
+.note{margin-top:4mm;background:#FFF8E5;border-left:1.4mm solid var(--gold);padding:2.2mm 3.5mm;font-size:8.8pt;line-height:1.45;border-radius:0 2mm 2mm 0}
+.hint{margin-top:5mm;font-size:8.5pt;color:var(--mut)}
+/* ค้าง */
+.pgrid{display:flex;gap:6mm}
+.pcol{flex:1;min-width:0}
+.pcol h3{padding:2mm 4mm;color:#fff;font-size:11pt;border-radius:2mm 2mm 0 0}
+.sm1{background:#B77F00}.sm2{background:var(--red)}
+.pcol ul{list-style:none;border:.3mm solid var(--line);border-top:0}
+.pcol li{padding:2.2mm 3.5mm;border-bottom:.2mm solid var(--line);font-size:9.8pt;line-height:1.45}
+.pcol li:last-child{border-bottom:0}.pcol li.urg{background:#FDECEA}
+.next{margin-top:6mm;background:var(--navy);color:#fff;padding:3mm 5mm;border-radius:2mm;font-size:10pt;border-left:2mm solid var(--gold)}
+
+.page.case{display:flex;flex-direction:column}
+.page.case .stage{flex:1;min-height:0}
+.stage.below{display:flex;flex-direction:column;justify-content:center}
+.stage.below .tb p{font-size:10.5pt}.stage.below .tb h4{font-size:10pt}
+.stage.side .tb p{font-size:11pt}.stage.side .tb h4{font-size:10pt}
+.stage.side{align-items:center}
+.hf{position:relative;flex:1;height:82mm;overflow:hidden;border-radius:2.5mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.25)}
+.hf img{width:100%;height:100%;object-fit:cover;display:block}
+.hf.before{outline:.9mm solid var(--red);outline-offset:-.9mm}.hf.after{outline:.9mm solid var(--green);outline-offset:-.9mm}
+.hero .hl{font-size:10pt}.hero .hl b{font-size:11.5pt}
+.heros{gap:5mm}
+.sfr{position:relative;height:74mm;border-radius:2.5mm;overflow:hidden;outline:.9mm solid var(--green);outline-offset:-.9mm;box-shadow:0 .6mm 2mm rgba(0,0,0,.25)}
+.sfr img{width:100%;height:100%;object-fit:cover;display:block}
+.scap{font-size:8pt;color:var(--mut);margin:1mm 0 2.5mm;min-height:7mm}
+.dcol li{font-size:10.5pt;padding:2.1mm 3mm}
+.mtxt p,.sbody p{font-size:10pt}
+.mh{font-size:11.5pt}
+.why{font-size:10.5pt}
+.badge{white-space:nowrap}
+.mrow .badge i,.mrow .badge{font-size:8pt}.mrow .badge i{display:none}
+.sfr{height:92mm}
