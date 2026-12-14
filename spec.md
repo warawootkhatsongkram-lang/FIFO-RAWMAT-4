@@ -10,7 +10,7 @@
 | `batch-fefo` | `projects/batch-fefo/` | ใส่เลข Batch 10 หลัก → ถอดวันที่ → เรียงลำดับจ่าย FEFO (`index.html`) | เฟสแรกเสร็จ รอเดย์ลองใช้ |
 | `stock-locator` | `projects/stock-locator/` | ใบจดสต๊อค (xlsx) + หน้าค้นหาโลเคชั่น/ใบจ่ายแยกโลเคชั่น (`stock.html`) | ใช้งานได้ รอเปิด GitHub Pages |
 | `label-check` | `projects/label-check/` | ตรวจป้ายวัตถุดิบจากรูปถ่าย + ทำป้ายใหม่ | กำลังตรวจรูป รอเดย์ตอบเรื่องทำป้าย |
-| `warehouse-report` | `projects/warehouse-report/` | รายงานสรุปงานปรับปรุงโกดัง ก่อน–หลัง ส่งผู้บริหาร (PDF) | ฉบับสมบูรณ์ 3–14 ธ.ค. (24 จุด) ส่งแล้ว รอเดย์ตรวจ |
+| `warehouse-report` | `projects/warehouse-report/` | รายงานสรุปงานปรับปรุงโกดัง ก่อน–หลัง ส่งผู้บริหาร (PDF) | ฉบับสมบูรณ์ 3–14 ธ.ค. (25 จุด) ส่งแล้ว รอเดย์ตรวจ |
 
 ไฟล์ร่วมที่ราก: `CLAUDE.md`, `MEMORY.md` (บทเรียนใช้ร่วมทุกโปรเจค), `README.md`
 
